@@ -31,7 +31,7 @@
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#productos">Productos</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#Club">Club</a></li>
+          <li><a href="#Reseñas">Reseñas</a></li>
           <li><a href="#contacto">Contacto</a></li>
       </ul>
 
@@ -53,7 +53,7 @@
 <main>
 
 <!-- ========SECCIÓN DE HERO======== -->
-<section class="intro" aria-labelledby="intro-title">
+<section class="intro" aria-labelledby="intro-title" id="inicio">
       <p class="intro-eyebrow">BIENVENIDO A ENTRE PÁGINAS</p>
       <h1 class="intro-title" id="intro-title">ENCONTRANDO<br><span>HISTORIAS</span></h1>
       <p class="intro-description">Historias cuidadosamente seleccionadas para conectar y descubrir nuevas culturas.</p>
@@ -66,7 +66,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card media-card-video"
@@ -193,7 +193,7 @@
               <h3>Alienación social</h3>
               <p class="price">$585 MXN</p>
               <p class="description">TUna saga familiar donde el amor, los secretos y el realismo mágico se entrelazan con la historia y los cambios políticos de Chile.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-indigno')">Ver producto</button>
             </div>
           </article> 
 
@@ -205,9 +205,9 @@
             <div class="product-body">
               <span class="tag">Realismo mágico</span>
               <h3>Memoria familiar</h3>
-              <p class="price">$100 MXN</p>
+              <p class="price">$469 MXN</p>
               <p class="description">Un misterio familiar marcado por secretos, creencias religiosas y una tragedia que desafía todo lo que parecía ser verdad.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-espíritus')">Ver producto</button>
             </div>
           </article>  
 
@@ -221,7 +221,7 @@
               <h3>Olvido y control</h3>
               <p class="price">$348 MXN</p>
               <p class="description">Una conmovedora historia de varias generaciones sobre el amor, el sacrificio, la identidad y la búsqueda de un hogar lejos de la tierra natal.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-memoria')">Ver producto</button>
             </div>
           </article>  
 
@@ -235,7 +235,7 @@
               <h3>	Familia y destino</h3>
               <p class="price">$499 MXN</p>
               <p class="description">Una historia llena de magia, naturaleza y esperanza sobre un niño extraordinario cuyo destino transformará la vida de una familia.</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-abejas')">Ver producto</button>
             </div>
           </article>   
 
@@ -247,7 +247,7 @@
        <section id="diferenciador" class="unicos">
       <div class="container">
         <div class="section-heading reveal">
-          <h2>¿Por qué elegirnos?</h2>
+          <h2 id="about">¿Por qué elegirnos?</h2>
         </div>
 
 
@@ -292,7 +292,7 @@
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">E X P E R I E N C E</p>
-          <h2>Lo que dicen nuestros clientes</h2>
+          <h2 id="Reseñas">Lo que dicen nuestros clientes</h2>
         </div>
 
 
@@ -395,7 +395,7 @@
 <div id="modal-catedrales" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-data-title">
     <div class="modal-panel">
       <div class="modal-image">
-        <img src="img/libro catedrales.jpg" alt="Portada libro catedrales">
+        <img src="img/catedrales C P.png" alt="Portada libro Catedrales">
         <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-catedrales')"><i data-lucide="x"></i></button>
       </div>
       <div class="modal-body">
@@ -420,7 +420,7 @@
   <div id="modal-Pachinko" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-data-title">
     <div class="modal-panel">
       <div class="modal-image">
-        <img src="img/libro Panchiko.jpg" alt="Portada libro Pachinko">
+        <img src="img/panchikoo.png" alt="Portada libro Pachinko">
         <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Pachinko')"><i data-lucide="x"></i></button>
       </div>
       <div class="modal-body">
@@ -439,6 +439,108 @@
       </div>
     </div>
   </div>
+
+
+  <!--MODAL PARA LA TARJETA 3-->
+  <div id="modal-indigno" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-data-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/Indigno de ser humano.png" alt="Portada libro Indigno de ser humano">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-indigno')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-indigno-title">Indigno de ser humano</h2>
+        <p class="price">$585 MXN</p>
+        <p>Yozo Oba es un joven incapaz de comprender las convenciones de la sociedad que lo rodea. Ocultando su sufrimiento detrás del humor, intenta encontrar su lugar en un mundo al que siente que no pertenece. Una profunda y desgarradora reflexión sobre la soledad, la identidad y la fragilidad humana.</p>
+        <h3>Detalles del libro</h3>
+        <ul>
+          <li>Autora: Osamu Dazai</li>
+          <li>Editorial: Satori</li>
+          <li>Género:Novela psicológica y existencial</li>
+          <li>Publicación original: 1948</li>
+          <li>Idioma:Español</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, me interesa comprar el libro Indigno de ser humano de Osamu Dazai.¿Está disponible?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!--MODAL PARA LA TARJETA 4-->
+  <div id="modal-espíritus" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-data-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/casa espirit.png" alt="Portada libro La casa de los espíritus">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-espíritus')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-espíritus-title">Libro 1 La casa de los espíritus</h2>
+        <p class="price">$298 MXN</p>
+        <p>  A lo largo de varias generaciones, la familia Trueba vive una historia marcada por el amor, las pasiones, los secretos y los conflictos políticos y sociales. Entre acontecimientos extraordinarios y profundas emociones, Isabel Allende construye una fascinante saga familiar donde la realidad y la magia se entrelazan.</p>
+        <h3>Detalles del libro</h3>
+        <ul>
+          <li>Autora:Isabel Allende</li>
+          <li>Editorial: DeBolsillo</li>
+          <li>Género:Realismo mágico y saga familiar</li>
+          <li>Publicación original: 1982</li>
+          <li>Idioma:Español</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, me interesa comprar el libro La casa de los espíritus de Isabel Allende.¿Está disponible?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!--MODAL PARA LA TARJETA 5-->
+  <div id="modal-memoria" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-data-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/policia memor.png" alt="Portada libro La polícia de la memoria">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-memoria')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-memoria-title">Libro La polícia de la memoria</h2>
+        <p class="price">$348 MXN</p>
+        <p>En una isla sin nombre, los objetos desaparecen misteriosamente y sus habitantes olvidan que alguna vez existieron. Una joven escritora intenta proteger a su editor, uno de los pocos capaces de conservar sus recuerdos, mientras una inquietante policía vigila que nadie desafíe el olvido. Una fascinante y perturbadora novela sobre la memoria, la identidad, la libertad y el poder de las palabras..</p>
+        <h3>Detalles del libro</h3>
+        <ul>
+          <li>Autora:Yoko Ogawa</li>
+          <li>Editorial: Tusquets Editores</li>
+          <li>Género: Ficción distópica y psicológica</li>
+          <li>Publicación original: 1994</li>
+          <li>Idioma:Español</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, me interesa comprar el libro La polícia de la memoria de Yogo Ogawa.¿Está disponible?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!--MODAL PARA LA TARJETA 6-->
+  <div id="modal-abejas" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-data-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/El murmullo abejas c.png" alt="Portada libro El murmullo de las abejas">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-abejas')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-abejas-title">Libro El murmullo de las abejas</h2>
+        <p class="price">$499 MXN</p>
+        <p>En el norte de México, durante una época marcada por la Revolución y la influenza española, un misterioso niño llamado Simonopio es encontrado bajo un puente, rodeado de abejas. Su llegada cambiará para siempre el destino de la familia Morales. Una entrañable historia sobre el amor, la familia, la naturaleza y los lazos invisibles que nos unen.</p>
+        <h3>Detalles del libro</h3>
+        <ul>
+          <li>Autora:Sofía Segovia</li>
+          <li>Editorial: Lumen</li>
+          <li>Género:Novela histórica y realismo mágico</li>
+          <li>Publicación original: 2015</li>
+          <li>Idioma:Español</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, me interesa comprar el libro El murmullo de las abejas de Sofia Segovia.¿Está disponible?')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
 
 
   <script src="js/script.js"></script>
